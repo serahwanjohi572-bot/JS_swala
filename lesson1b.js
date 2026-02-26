@@ -1,5 +1,4 @@
-// variables-- refers to a container that holds data
-
+// variables-- refers to a container that holds data/values usualy enclosed in double quitation marks
 let username = 'Rhizzy';
 const age = 17;
 // var is outdated

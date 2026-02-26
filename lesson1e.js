@@ -1,4 +1,4 @@
-// objects--(dictionary) and arrays--(lists)
+// objects--(dictionary) uses curly braces and arrays--(lists) uses square brackets
 //object-- is a collection of key-value pairs where each key (property) is associated with a value. The value can be any valid javascript datatype
 let person = {
     name : "Rhizzy",

@@ -14,10 +14,10 @@ let isRegistered = true;
 console.log(isAdult);
 console.log(isRegistered)
 
-// undefined -- unknown
+// undefined -- unknown-- when a variable is declared but no value is assigned, the variable is assigned undefined
 let somevariables;
 console.log(somevariables)
 
-// nul--
+// nul-- its the explicit and intentional absence of a value
 let user = null;
 console.log(user);
