@@ -16,3 +16,13 @@ function add(){
     console.log(`the answer is; ${answer}`)
 }
 add()
+
+
+function myCountry() {
+    console.log(`The name of my country is Kenya`) 
+    console.log(`it has more than 49 tribes`)
+    console.log(`Headed by Ruto`)
+    console.log(`It is one of the countries in Africa that embraces unity`)
+    console.log(`it exports flowers`)
+}
+myCountry()
